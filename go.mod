@@ -3,7 +3,7 @@ module github.com/okamyuji/slack-skeleton-go-htmx
 go 1.26.10
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/mysql v0.45.0
